@@ -3,273 +3,541 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mechanical Engineering Portfolio — Arunkarthick Ramesh</title>
-  <meta name="description" content="Portfolio of Arunkarthick Ramesh, mechanical design and structural engineer. Creo, Ansys, EN 81-20, EN 1993.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
-  <link rel="icon" href="images/portrait.jpg">
+  <title>Arunkarthick Ramesh | Mechanical Design &amp; Structural Analysis Engineer</title>
+  <meta name="description" content="Portfolio of Arunkarthick Ramesh, a mechanical design and structural analysis engineer with 8+ years of industrial experience in CAD, FEM validation, tooling design, engineering automation and root cause analysis.">
+  <meta name="author" content="Arunkarthick Ramesh">
+  <meta name="theme-color" content="#0B1D2C">
+  <!-- SEO: after publishing, change this address to your real site address. -->
+  <link rel="canonical" href="https://arunramesh07.github.io/portfolio/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Arunkarthick Ramesh | Mechanical Design &amp; Structural Analysis Engineer">
+  <meta property="og:description" content="8+ years in mechanical design, structural analysis and FEM validation, tooling design, automation and root cause analysis.">
+  <meta property="og:url" content="https://arunramesh07.github.io/portfolio/">
+  <meta property="og:image" content="https://arunramesh07.github.io/portfolio/assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/portfolio.css">
+  <script>document.documentElement.classList.add('js');</script>
+
+  <!-- Structured data for search engines -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Arunkarthick Ramesh",
+    "jobTitle": "Mechanical Design & Structural Analysis Engineer",
+    "url": "https://arunramesh07.github.io/portfolio/",
+    "email": "mailto:kaminiramesharun@gmail.com",
+    "image": "https://arunramesh07.github.io/portfolio/assets/images/photo.jpg",
+    "sameAs": ["https://www.linkedin.com/in/r-arun-karthick-445a8310a/", "https://github.com/ArunRamesh07"],
+    "alumniOf": "Anna University",
+    "knowsAbout": ["Mechanical design", "Structural analysis", "Finite element method", "ANSYS", "Creo", "GD&T", "Tooling design", "Engineering automation", "Root cause analysis"]
+  }
+  </script>
 </head>
 <body>
-  <a class="skip" href="#top">Skip to content</a>
-  <header class="hero" id="top">
-    <nav class="nav" aria-label="Primary">
-      <a class="mark" href="#top" aria-label="Home">AK</a>
-      <a href="#top" aria-current="page">Home</a>
-      <a href="resume.html">Resume</a>
-      <a href="#projects">Projects</a>
-      <a href="#awards">Awards</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <div>
-      <p>Mechanical Engineering Portfolio</p>
-      <h1>Arunkarthick Ramesh</h1>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- Icon sprite: reused with <svg><use href="#i-name"/></svg> -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-cube" viewBox="0 0 24 24"><path d="M12 2l9 5v10l-9 5-9-5V7z M12 12l9-5 M12 12v10 M12 12L3 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12c2-6 4-6 6 0s4 6 6 0 4-6 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M3 20h18M3 4h18" stroke="currentColor" stroke-width="1.2" opacity=".5"/></symbol>
+      <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 16L16 3l5 5L8 21z M7 12l2 2 M10 9l2 2 M13 6l2 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="7" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+      <symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 12.5l3 3 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 4h6a2 2 0 012 2v14a2 2 0 00-2-2H4z M20 4h-6a2 2 0 00-2 2v14a2 2 0 012-2h6z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 014 0v4M12 10v7" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 10-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+      <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5m0 0l-6 6m6-6l6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+      <symbol id="i-badge" viewBox="0 0 24 24"><path d="M12 3l2.4 2.2 3.2-.3.9 3.1 2.8 1.7-1.3 3 1.3 3-2.8 1.7-.9 3.1-3.2-.3L12 21l-2.4-2.2-3.2.3-.9-3.1L2.7 14l1.3-3-1.3-3 2.8-1.7.9-3.1 3.2.3z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M8.5 12l2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header" id="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Arunkarthick Ramesh, back to top">
+        <span class="brand-mark" aria-hidden="true">AR</span>
+        <span>Arunkarthick Ramesh</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list" aria-label="Open menu"><span></span></button>
+      <nav aria-label="Main">
+        <ul class="nav-list" id="nav-list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#international">International</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
     </div>
   </header>
 
-  <main>
-    <section class="wrap" id="summary">
-      <h2>Summary</h2>
-      <p class="center">
-        I design load-bearing hardware and check it by calculation.
-        Eight years with elevator equipment and industrial chain, in Creo and Ansys, to EN 81-20 and EN 1993.
-      </p>
-      <p class="here">I am here</p>
-      <div class="path" aria-label="Career path">
-        <span class="pill study">B.E. Mechanical, 2014–2018</span>
-        <span class="arrow" aria-hidden="true">→</span>
-        <span class="pill renold">Renold, chain design</span>
-        <span class="arrow" aria-hidden="true">→</span>
-        <span class="pill now">KONE, structural design</span>
-      </div>
-      <div class="split">
-        <div>
-          <h3>What I do</h3>
-          <ul>
-            <li>Take a requirement to a Creo model and a manufacturing drawing.</li>
-            <li>Check strength in Ansys and by hand, including bolts and welds.</li>
-            <li>Release the pack through PDM with a strength team.</li>
-          </ul>
+  <main id="main">
+
+    <!-- ===================== 1. HOME ===================== -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Mechanical Engineer</p>
+            <h1 id="hero-title">Arunkarthick Ramesh</h1>
+            <p class="role">Mechanical Design &amp; Structural Analysis Engineer</p>
+            <p class="lead">8+ years of industrial experience across the engineering lifecycle: CAD design, structural validation with FEM and hand calculations, tooling and manufacturing support, and continuous improvement through automation and root cause analysis.</p>
+            <div class="hero-cta">
+              <a class="btn btn-primary" href="assets/resume/Arunkarthick-Ramesh-Resume.pdf" download>
+                <svg aria-hidden="true"><use href="#i-download"/></svg> Download resume
+              </a>
+              <a class="btn btn-ghost" href="#projects">View projects</a>
+              <a class="btn btn-ghost" href="#contact">Contact me</a>
+            </div>
+          </div>
+
+          <!-- Photo: head and shoulders shown in full. Replace assets/images/photo*.jpg to change it. -->
+          <figure class="portrait">
+            <div class="portrait-frame">
+              <img src="assets/images/photo.jpg"
+                   srcset="assets/images/photo-sm.jpg 480w, assets/images/photo.jpg 650w"
+                   sizes="(max-width: 900px) 70vw, 340px"
+                   width="650" height="754" alt="Arunkarthick Ramesh smiling outdoors at sunset, wearing glasses and a teal polo shirt" fetchpriority="high">
+            </div>
+            <figcaption><strong>Arunkarthick Ramesh</strong>Mechanical Design &amp; Structural Analysis</figcaption>
+          </figure>
         </div>
-        <div>
-          <h3>What a company gets</h3>
-          <ul>
-            <li>Drawings a factory can build, with GD&amp;T and a BOM.</li>
-            <li>A calculation that says if the steel part is strong enough.</li>
-            <li>The same bolt check repeated in Ansys, not typed by hand.</li>
-          </ul>
+
+        <ul class="metrics" aria-label="Key achievements">
+          <li class="metric"><b data-count="8" data-suffix="+">8+</b><span>years of industrial experience in design, analysis and tooling</span></li>
+          <li class="metric"><b data-count="97" data-prefix="&minus;" data-suffix="%">&minus;97%</b><span>input time per activity in a strength calculation (30 min to 1 min)</span></li>
+          <li class="metric"><b data-count="87" data-prefix="&minus;" data-suffix="%">&minus;87%</b><span>time to find the worst bolt reaction in ANSYS (15 min to 2 min per probe)</span></li>
+          <li class="metric"><b data-count="56" data-prefix="&minus;" data-suffix="%">&minus;56%</b><span>analysis time with a Lean calculation template (18 h to 8 h)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">About me</p>
+          <h2 id="about-title">An engineer who connects design, analysis and the shop floor</h2>
         </div>
-      </div>
-    </section>
-
-    <section class="wrap" id="experience">
-      <h2>Experience</h2>
-      <div class="timeline">
-        <article class="item right">
-          <span class="dot" aria-hidden="true"></span>
-          <p class="when">Dec 2021 – Present</p>
-          <p class="where">Chennai</p>
-          <div class="card">
-            <div class="card-head">
-              <img class="brand-kone" src="images/logo-kone.png" alt="KONE">
-              <div>
-                <h3>Special Engineering Specialist</h3>
-                <p>Shaft Mechanical &amp; Component Engineering</p>
-              </div>
-            </div>
-            <figure class="shot">
-              <img src="images/kone-shaft.png" alt="Elevator machine, ropes, and counterweight in a shaft">
-            </figure>
-            <ul>
-              <li>Design and validate EN 81-20 load-bearing components in Creo for Europe and China, about three projects a month.</li>
-              <li>Check non-standard parts and large assemblies in Ansys Workbench and by hand. On one or two critical projects a quarter I do both the design and the analysis.</li>
-              <li>Mentor six strength engineers from the input data through PDM release. Root-cause work with 5 Whys. Ace Performer in 2023 and 2025.</li>
-              <li>Six Sigma Green Belt initiative, still running: 50 h to 3 h per project, about €1,000 to €120, plus a further 30% cost reduction. With R&amp;D, analysis time from 18 h to 8 h.</li>
-              <li>Two months in Finland on high-rise design and structural analysis.</li>
+        <div class="about-grid">
+          <div class="reveal">
+            <p>I am a mechanical engineer with more than eight years in industry. I have designed load-bearing components in Creo, checked them with FEM in ANSYS Workbench and by hand to EN 1993, and worked closely with design engineers to turn the results into better designs.</p>
+            <p>Earlier in my career I designed press tools, welding fixtures and jigs together with the production teams, applying GD&amp;T to ASME Y14.5 so that every tool could be built, measured and used without trouble. That experience still shapes how I design: I always ask how the part will be made and checked.</p>
+            <p>I also like removing repeat work. I have built scripts and small tools in Python, VBA and Power Apps that cut routine calculation steps from minutes to seconds, and I use 5 Whys root cause analysis to agree corrective actions that stay fixed.</p>
+            <h3 style="margin-top:1.6em;font-size:1.05rem">Where I want to contribute</h3>
+            <ul class="chips" aria-label="Target industries">
+              <li class="chip">Mechanical product design</li>
+              <li class="chip">Structural analysis &amp; FEA</li>
+              <li class="chip">Industrial equipment &amp; machinery</li>
+              <li class="chip">Semiconductor &amp; high-tech equipment</li>
+              <li class="chip">Aerospace &amp; space</li>
+              <li class="chip">Manufacturing &amp; product development</li>
             </ul>
           </div>
-        </article>
-        <article class="item left">
-          <span class="dot" aria-hidden="true"></span>
-          <p class="when">Apr 2019 – Dec 2021</p>
-          <p class="where">Dindigul</p>
-          <div class="card">
-            <div class="card-head">
-              <img src="images/logo-renold.svg" alt="Renold">
-              <div>
-                <h3>Design Engineer</h3>
-                <p>Renold Einbeck and Renold Chain India</p>
-              </div>
-            </div>
-            <div class="shots">
-              <img class="part" src="images/renold-sprocket.png" alt="Hub and segmented sprockets">
-              <img class="scene" src="images/renold-transmission.png" alt="Chain transmission on a sprocket">
-              <img class="scene" src="images/renold-chain.png" alt="Attachment chain">
-            </div>
-            <ul>
-              <li>20–25 Einbeck drawings a month, and about four India drawings a month, in AutoCAD, Creo, and Windchill.</li>
-              <li>Progressive, compound, and crank-press tools, welding fixtures, drilling and boring jigs, and segmented and hub sprockets.</li>
-              <li>Standards on that work: ISO 606, ASME B29.8, and BS 4116. Also the global standardisation drawing set.</li>
-            </ul>
-          </div>
-        </article>
-        <article class="item right">
-          <span class="dot" aria-hidden="true"></span>
-          <p class="when">Jul 2018 – Apr 2019</p>
-          <p class="where">Dindigul</p>
-          <div class="card">
-            <div class="card-head">
-              <img src="images/logo-renold.svg" alt="Renold">
-              <div>
-                <h3>Trainee, then Business Development</h3>
-                <p>Renold Chain India</p>
-              </div>
-            </div>
-            <ul>
-              <li>Time studies on hydraulic-press work and drawings for punch and tool parts, then OEM, dealer, and regional sales.</li>
-              <li>Customer base up 20%.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+          <aside class="card reveal" aria-label="Quick facts">
+            <h3>Quick facts</h3>
+            <dl class="facts">
+              <div><dt>Role</dt><dd>Mechanical Design &amp; Structural Analysis Engineer</dd></div>
+              <div><dt>Experience</dt><dd>8+ years industrial, 8+ years CAD, about 4 years ANSYS</dd></div>
+              <div><dt>Based in</dt><dd>India, open to international relocation</dd></div>
+              <div><dt>Languages</dt><dd>English (fluent), Tamil (native), German (A1)</dd></div>
+              <div><dt>Education</dt><dd>B.E. Mechanical Engineering, Anna University</dd></div>
+            </dl>
+          </aside>
+        </div>
 
-    <section class="wrap" id="projects">
-      <h2>Projects</h2>
-      <div class="projects">
-        <article class="project">
-          <div class="band"></div>
-          <div class="body">
-            <div class="tag">KONE · Ansys</div>
-            <h3>EN bolt checks</h3>
-            <p>IronPython scripts in Ansys Mechanical 2025 R1 read Beam Probes and Joint Probes. They check slip plus EN 1993-1-8 tension, shear, and combined utilization. Bolt size comes from the beam radius.</p>
-          </div>
-        </article>
-        <article class="project personal">
-          <div class="band"></div>
-          <div class="body">
-            <div class="tag">Personal · 2026</div>
-            <h3>STRUCTIVA</h3>
-            <p>A local 2D structural tool. Reactions from equilibrium, shear-force and bending-moment diagrams, and basic truss analysis.</p>
-          </div>
-        </article>
-        <article class="project team">
-          <div class="band"></div>
-          <div class="body">
-            <div class="tag">Team tool</div>
-            <h3>Lesson register</h3>
-            <p>A Power Apps register of engineering learnings. Team efficiency up 20%. Repeat issues down 5%.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="wrap" id="awards">
-      <h2>Awards</h2>
-      <div class="awards">
-        <article class="award">
-          <div class="tag">KONE · 2026</div>
-          <h3>Innovation Award</h3>
-          <p>Top 10 ideas out of 169.</p>
-        </article>
-        <article class="award">
-          <div class="tag">KONE · 2023 and 2025</div>
-          <h3>Ace Performer</h3>
-          <p>Named for quality of delivery and utilisation in both years.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="wrap" id="about">
-      <h2>About</h2>
-      <div class="about">
-        <img src="images/portrait.jpg" alt="Portrait of Arunkarthick Ramesh">
-        <div>
-          <p>Special Engineering Specialist at KONE in Chennai. I take elevator components from a requirement to a Creo model, a manufacturing drawing, and a strength check, using Ansys Workbench, hand calculation, or both.</p>
-          <p>I mentor a six-person strength team through to PDM release. A two-month assignment in Finland was on high-rise design and structural analysis.</p>
-          <p>Before KONE I designed chain hardware at Renold in Dindigul, including work for Renold Einbeck: drawings, press tools, jigs, sprockets, and the standards ISO 606, ASME B29.8, and BS 4116.</p>
-          <p>At work I use Creo 9 and AutoCAD. SolidWorks and Siemens NX are from my degree only. Codes I use are EN 81-20 and EN 1993, including bolts, welds, buckling, and beam reactions for isolation selection.</p>
-          <p>B.E. Mechanical Engineering, CGPA 7.5/10, Sri Ramakrishna Institute of Technology, Anna University, Coimbatore, 2014–2018.</p>
+        <div class="approach" aria-label="Engineering approach">
+          <article class="card reveal"><span class="num">01</span><h3>Understand the load path</h3><p>Start from the requirement and the real loads, then model only what matters.</p></article>
+          <article class="card reveal"><span class="num">02</span><h3>Verify twice</h3><p>Check FEM results by hand calculation before recommending a change.</p></article>
+          <article class="card reveal"><span class="num">03</span><h3>Design for the shop floor</h3><p>DFM, DFA and sensible tolerances so parts and tools can be made and measured.</p></article>
+          <article class="card reveal"><span class="num">04</span><h3>Automate the repeats</h3><p>Turn routine steps into scripts and tools, and find the root cause of problems.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="wrap contact" id="contact">
-      <h2>Contact</h2>
-      <p><a href="mailto:kaminiramesharun@gmail.com">kaminiramesharun@gmail.com</a></p>
-      <p><a href="https://www.linkedin.com/in/r-arun-karthick-445a8310a/" target="_blank" rel="noopener">LinkedIn</a></p>
-      <p><a href="resume.html">Open resume</a></p>
+    <!-- ===================== 3. CORE SKILLS ===================== -->
+    <section class="alt" id="skills" aria-labelledby="skills-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Core skills</p>
+          <h2 id="skills-title">Tools and methods I use to deliver</h2>
+          <p>Levels are stated honestly: industrial means used in day-to-day work, academic means learned through study or projects.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-cube"/></svg></span>
+            <h3>CAD &amp; design</h3>
+            <ul class="skill-list">
+              <li>Creo 11.0 with Pro/PROGRAM <em>Industrial, 8+ years of CAD</em></li>
+              <li>AutoCAD <em>2D drawings</em></li>
+              <li>SolidWorks <em>Academic</em></li>
+              <li>Siemens NX <em>Academic</em></li>
+              <li>Design scope <em>Sheet metal, welded and bolted structures, large assemblies</em></li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-wave"/></svg></span>
+            <h3>Structural analysis &amp; FEM</h3>
+            <ul class="skill-list">
+              <li>ANSYS Workbench <em>Industrial, about 4 years</em></li>
+              <li>Static, modal, buckling <em>Industrial</em></li>
+              <li>HyperMesh <em>Academic certificate</em></li>
+              <li>Hand verification to EN 1993 <em>Members, bolted and welded joints, weld fatigue, buckling</em></li>
+              <li>MathCAD <em>Calculation sheets</em></li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-ruler"/></svg></span>
+            <h3>Design for X &amp; tolerancing</h3>
+            <ul class="skill-list">
+              <li>GD&amp;T to ASME Y14.5 <em>Applied on tools and fixtures</em></li>
+              <li>Tolerance stack-up <em>Basics</em></li>
+              <li>DFM and DFA <em>Industrial</em></li>
+              <li>DFMEA / FMEA <em>Design failure analysis</em></li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-gear"/></svg></span>
+            <h3>Manufacturing &amp; tooling</h3>
+            <ul class="skill-list">
+              <li>Press tools <em>Progressive, compound, crank</em></li>
+              <li>Welding fixtures, drill and boring jigs <em>Designed</em></li>
+              <li>Sheet metal forming, welding, machined parts <em>Process knowledge</em></li>
+              <li>Heat treatment and metallurgy <em>Requirements and how they are checked</em></li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-code"/></svg></span>
+            <h3>Automation &amp; digital tools</h3>
+            <ul class="skill-list">
+              <li>Python <em>ANSYS (IronPython) scripting</em></li>
+              <li>VBA and macros <em>Routine task automation</em></li>
+              <li>Power Apps <em>Internal tools</em></li>
+              <li>Windchill / PDM, SAP <em>BOM, revisions, change management</em></li>
+            </ul>
+          </article>
+          <article class="card skill-card reveal">
+            <span class="icon"><svg aria-hidden="true"><use href="#i-check"/></svg></span>
+            <h3>Quality &amp; continuous improvement</h3>
+            <ul class="skill-list">
+              <li>5 Whys root cause analysis <em>Corrective actions</em></li>
+              <li>Lean engineering <em>Applied</em></li>
+              <li>Six Sigma <em>Yellow Belt, Green Belt project support</em></li>
+              <li>Technical documentation <em>Reports, CSR, BOM, EDS</em></li>
+            </ul>
+          </article>
+        </div>
+        <article class="card reveal" style="margin-top:20px">
+          <div style="display:flex;gap:14px;align-items:flex-start">
+            <span class="icon" style="flex:none;display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--navy);color:var(--cyan)"><svg aria-hidden="true" width="24" height="24"><use href="#i-book"/></svg></span>
+            <div>
+              <h3 style="margin-bottom:10px">Standards</h3>
+              <ul class="chips"><li class="chip">ASME Y14.5</li><li class="chip">EN 1993</li><li class="chip">EN 81-20</li><li class="chip">ISO 606</li><li class="chip">ASME B29.8</li><li class="chip">BS 4116</li></ul>
+            </div>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section class="wrap" id="feedback">
-      <h2>Feedback</h2>
-      <p class="center">A like or a short comment is welcome. Comments are emailed to me.</p>
-      <div class="feedback-box">
-        <button class="like" id="like" type="button" aria-pressed="false">Like</button>
-        <p class="like-note" id="like-note"></p>
-        <form id="note-form">
-          <label for="note-name">Name</label>
-          <input id="note-name" name="name" autocomplete="name" maxlength="80">
-          <label for="note-body">Comment</label>
-          <textarea id="note-body" name="message" required maxlength="2000"></textarea>
-          <button class="send" type="submit">Send comment</button>
-          <p class="note-status" id="note-status" role="status"></p>
-        </form>
+    <!-- ===================== 4. EXPERIENCE ===================== -->
+    <section id="experience" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Professional experience</p>
+          <h2 id="exp-title">Career history</h2>
+          <p>Eight years, from tooling design to structural analysis and automation.</p>
+        </div>
+        <div class="timeline">
+          <article class="card role-card reveal">
+            <div class="role-meta"><h3>Special Engineering Specialist, Shaft Mechanical &amp; Component Engineering</h3><span class="role-date">12/2021 – Present</span></div>
+            <p class="role-org">KONE Elevators, Chennai, India</p>
+            <ul>
+              <li>Design of load-bearing components in Creo to EN 81-20 for the European and Chinese markets, about three projects a month, with drawings and technical documentation released in PDM following DFM and DFA.</li>
+              <li>Structural analysis of non-standard components and large assemblies in ANSYS Workbench (static, modal, buckling), verified by hand to EN 1993 for steel members, bolted and welded joints, weld fatigue and buckling.</li>
+              <li>Root cause analysis (5 Whys) with the design engineers when results differ from expectations, agreeing corrective actions and design changes until the strength requirements are met.</li>
+              <li>Ownership of both design and FEM on 1–2 critical projects a quarter, with analysis reports that support the design decisions.</li>
+              <li>Engineering automation with MathCAD and XML, Python scripts in ANSYS Mechanical and a Power Apps tool (see the projects below).</li>
+            </ul>
+          </article>
+          <article class="card role-card reveal">
+            <div class="role-meta"><h3>Design Engineer</h3><span class="role-date">04/2019 – 12/2021</span></div>
+            <p class="role-org">Renold Chain India Pvt. Ltd., Dindigul, India (supporting Renold Einbeck and Renold India)</p>
+            <ul>
+              <li>Design of large progressive and compound press tool assemblies, crank press tools, welding fixtures and drill and boring jigs, applying GD&amp;T and tolerancing to ASME Y14.5, working with the shop floor production teams so the tools could be built and used without trouble.</li>
+              <li>Preparation of 20–25 drawings a month for Renold Einbeck (new parts, AutoCAD-to-Creo conversion, revisions released in Windchill) and about 4 customer-approval and manufacturing drawings a month for Renold India.</li>
+              <li>Management of large 3D CAD assemblies, CSR, BOM and EDS documents, and support of the global standardisation of chains and forming tools.</li>
+            </ul>
+          </article>
+          <article class="card role-card reveal">
+            <div class="role-meta"><h3>Business Development Engineer</h3><span class="role-date">01/2019 – 04/2019</span></div>
+            <p class="role-org">Renold Chain India Pvt. Ltd., Dindigul, India</p>
+            <ul>
+              <li>Grew the customer base by 20% by approaching potential clients and consolidating weaker segments; managed CRM with OEMs, dealers and regional sales teams.</li>
+            </ul>
+          </article>
+          <article class="card role-card reveal">
+            <div class="role-meta"><h3>Graduate Engineer Trainee</h3><span class="role-date">07/2018 – 12/2018</span></div>
+            <p class="role-org">Renold Chain India Pvt. Ltd., Dindigul, India</p>
+            <ul>
+              <li>Time studies on hydraulic press operations and preparation of manufacturing drawings for punch and tool components.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 5. PROJECTS ===================== -->
+    <section class="alt" id="projects" aria-labelledby="proj-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Engineering projects</p>
+          <h2 id="proj-title">Case studies</h2>
+          <p>Each case study shows the challenge, what I did and the measured result.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects by category">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="structural" aria-pressed="false">Structural analysis</button>
+          <button class="filter" type="button" data-filter="automation" aria-pressed="false">Automation</button>
+          <button class="filter" type="button" data-filter="tooling" aria-pressed="false">Tooling &amp; manufacturing</button>
+          <button class="filter" type="button" data-filter="quality" aria-pressed="false">Quality &amp; Lean</button>
+        </div>
+
+        <!-- To add a project: copy one <article class="card project"> block, change data-cat, image, and text. -->
+        <div class="projects" id="project-list">
+
+          <article class="card project reveal" data-cat="automation">
+            <img src="assets/images/projects/guide-rail-automation.svg" width="800" height="450" loading="lazy" alt="Bar chart: guide rail calculation input time falls from about 30 minutes to about 1 minute, a 97 percent reduction">
+            <div class="project-body">
+              <h3>Guide rail strength calculation automation</h3>
+              <p class="tagline">MathCAD · XML · engineering automation</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Input values for the guide rail strength calculation were entered by hand, which was slow, error-prone and caused clarification delays.</dd></div>
+                <div><dt>What I did</dt><dd>Built a method that reads the input values from an XML file and fills them into the MathCAD calculation, as a corrective action for the manual step.</dd></div>
+              </dl>
+              <p class="result">Input per activity: about 30 min to 1 min (−97%). One job: 8 h to 2 h (−75%). No input errors, and colleagues outside the strength team can fill in the inputs.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="structural automation">
+            <img src="assets/images/projects/ansys-bolt-scripting.svg" width="800" height="450" loading="lazy" alt="Bar chart: finding the worst bolt reaction falls from about 15 minutes to about 2 minutes per probe, an 87 percent reduction">
+            <div class="project-body">
+              <h3>Scripted bolt checks and meshing in ANSYS Mechanical</h3>
+              <p class="tagline">Python (IronPython) · ANSYS Mechanical · EN 1993</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Finding the worst bolt reaction for a bracket analysis by hand took about 15 minutes per probe, and the same checks were repeated on every project.</dd></div>
+                <div><dt>What I did</dt><dd>Wrote Python scripts for ANSYS Mechanical that find the worst bolt reaction, run bolt checks on probe results (tension, shear, combined and slip) with the outcome shown as a pass/fail legend, and mesh bodies by Named Selection names.</dd></div>
+              </dl>
+              <p class="result">About 15 min to about 2 min per probe (−87%), with the same checks applied the same way every time.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="structural">
+            <img src="assets/images/projects/structural-verification.svg" width="800" height="450" loading="lazy" alt="Workflow: requirement and loads, Creo model, ANSYS FEM, hand check to EN 1993, design review, release in PDM">
+            <div class="project-body">
+              <h3>Structural verification of load-bearing components</h3>
+              <p class="tagline">Creo · ANSYS Workbench · EN 1993 · EN 81-20</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Non-standard components and large assemblies had to meet strength requirements, and FEM results can mislead if they are not checked.</dd></div>
+                <div><dt>What I did</dt><dd>Modelled in Creo, analysed in ANSYS (static, modal, buckling) and verified results by hand to EN 1993 for members, bolted and welded joints, weld fatigue and buckling. I reviewed the results with the design engineers, recommended changes with DFM and DFA in mind, and used 5 Whys when results did not match expectations.</dd></div>
+              </dl>
+              <p class="result">Designs reach release meeting their strength requirements. I own design and FEM on 1–2 critical projects a quarter.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="tooling">
+            <img src="assets/images/projects/tooling-tolerancing.svg" width="800" height="450" loading="lazy" alt="Illustration of a plate with two bored holes, datums A and B and a position feature control frame">
+            <div class="project-body">
+              <h3>Press tools, welding fixtures and jigs</h3>
+              <p class="tagline">Creo · AutoCAD · GD&amp;T (ASME Y14.5) · Windchill</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Tools and fixtures had to be buildable, measurable and usable by the production teams.</dd></div>
+                <div><dt>What I did</dt><dd>Designed large progressive and compound press tool assemblies, crank press tools, welding fixtures and drill and boring jigs. Applied GD&amp;T and tolerancing, managed large 3D assemblies and prepared CSR, BOM and EDS documents, working with the shop floor teams throughout.</dd></div>
+              </dl>
+              <p class="result">Tools built and used without trouble, with 20–25 drawings a month released for one site alone.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="quality automation">
+            <img src="assets/images/projects/corrective-action-tool.svg" width="800" height="450" loading="lazy" alt="Workflow: result differs from expectation, root cause with 5 Whys, corrective action, recorded and searchable, newcomers look it up first">
+            <div class="project-body">
+              <h3>Corrective action knowledge tool</h3>
+              <p class="tagline">Power Apps · 5 Whys · knowledge sharing</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Newcomers did not know the earlier corrective actions for each component and could repeat past mistakes.</dd></div>
+                <div><dt>What I did</dt><dd>Built a Power Apps tool where they can look up earlier corrective actions before they design, building quality awareness in the team.</dd></div>
+              </dl>
+              <p class="result">Team efficiency improved by 20% and repeat issues dropped by 5%.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="quality">
+            <img src="assets/images/projects/green-belt-support.svg" width="800" height="450" loading="lazy" alt="Bar chart: engineering effort per project falls from 50 hours to 3 hours">
+            <div class="project-body">
+              <h3>Six Sigma Green Belt project support: bracket strength</h3>
+              <p class="tagline">Six Sigma · Lean · calculation method</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Checking bracket strength and functional range needed a lot of engineering effort on every project.</dd></div>
+                <div><dt>What I did</dt><dd>Supported a global Green Belt project on bracket strength and functional range.</dd></div>
+              </dl>
+              <p class="result">Engineering effort cut from 50 h to 3 h per project (about €1,000 to €120), adding 30% in global cost savings.</p>
+            </div>
+          </article>
+
+          <article class="card project reveal" data-cat="quality">
+            <img src="assets/images/projects/lean-template.svg" width="800" height="450" loading="lazy" alt="Bar chart: analysis time falls from 18 hours to 8 hours">
+            <div class="project-body">
+              <h3>Lean calculation template, tested and shared</h3>
+              <p class="tagline">Lean engineering · knowledge sharing</p>
+              <dl class="case">
+                <div><dt>Challenge</dt><dd>Routine structural calculations took far longer than they needed to.</dd></div>
+                <div><dt>What I did</dt><dd>Tested a calculation template built by R&amp;D, used it in my own projects and shared the method in a team knowledge-sharing workshop.</dd></div>
+              </dl>
+              <p class="result">Analysis time fell from 18 h to 8 h (−56%).</p>
+            </div>
+          </article>
+        </div>
+        <p class="project-note">Project images are original illustrations. Figures are my own measurements on my own tasks.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 6. ACHIEVEMENTS ===================== -->
+    <section class="dark" id="achievements" aria-labelledby="ach-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Achievements &amp; recognition</p>
+          <h2 id="ach-title">Awards and measurable improvements</h2>
+        </div>
+        <div class="award-grid">
+          <article class="award reveal"><span class="year">2026</span><h3>Innovation Award</h3><p>Idea selected among the Top 10 of 169 submissions.</p></article>
+          <article class="award reveal"><span class="year">2023 &amp; 2025</span><h3>Ace Performer Award</h3><p>Recognised for quality delivery and utilisation excellence.</p></article>
+          <article class="award reveal"><span class="year">Global project</span><h3>Green Belt contribution</h3><p>Support of a global Green Belt project that added 30% in global cost savings.</p></article>
+        </div>
+        <div class="table-wrap reveal">
+          <table>
+            <caption>Measured improvements</caption>
+            <thead><tr><th scope="col">Improvement</th><th scope="col">Before</th><th scope="col">After</th><th scope="col">Change</th></tr></thead>
+            <tbody>
+              <tr><td>Guide rail calculation input, per activity</td><td>about 30 min</td><td>about 1 min</td><td>−97%</td></tr>
+              <tr><td>Guide rail calculation, one job</td><td>8 h</td><td>2 h</td><td>−75%</td></tr>
+              <tr><td>Worst bolt reaction in ANSYS, per probe</td><td>about 15 min</td><td>about 2 min</td><td>−87%</td></tr>
+              <tr><td>Analysis time with Lean template</td><td>18 h</td><td>8 h</td><td>−56%</td></tr>
+              <tr><td>Engineering effort per project (Green Belt support)</td><td>50 h</td><td>3 h</td><td>−94%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="project-note" style="color:#9fb7c5">Also: team efficiency +20% and repeat issues −5% with the corrective action tool; customer base +20% during a business development assignment.</p>
+      </div>
+    </section>
+
+    <!-- ===================== 7. INTERNATIONAL ===================== -->
+    <section id="international" aria-labelledby="intl-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">International experience</p>
+          <h2 id="intl-title">Working across borders</h2>
+        </div>
+        <figure class="banner reveal">
+          <img src="assets/images/photo-wide.jpg" width="1200" height="628" loading="lazy" alt="Arunkarthick Ramesh standing at an outdoor viewpoint at sunset, with forest and a colourful sky behind him">
+        </figure>
+        <div class="intl">
+          <article class="card reveal">
+            <h3><span class="tag">Finland</span> Onsite engineering assignment</h3>
+            <p>Two months onsite in Finland supporting high-rise elevator design and structural analysis, working directly with the local engineering team.</p>
+          </article>
+          <article class="card reveal">
+            <h3><span class="tag">Global</span> Collaboration</h3>
+            <ul>
+              <li>Components designed for the European and Chinese markets.</li>
+              <li>Drawings and revisions prepared for the Einbeck (Germany) design team.</li>
+              <li>Support of a global Six Sigma Green Belt project.</li>
+              <li>English fluent, German A1 and learning, Tamil native.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8. EDUCATION ===================== -->
+    <section class="alt" id="education" aria-labelledby="edu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Education &amp; certifications</p>
+          <h2 id="edu-title">Learning that supports the work</h2>
+        </div>
+        <div class="edu-grid">
+          <article class="card reveal">
+            <h3>Education</h3>
+            <p class="degree">Bachelor of Engineering in Mechanical Engineering</p>
+            <p style="margin:0">Sri Ramakrishna Institute of Technology (Anna University), India<br>2014 – 2018 · CGPA 7.5 / 10</p>
+          </article>
+          <article class="card reveal">
+            <h3>Certifications</h3>
+            <ul class="cert-list">
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>Six Sigma Yellow Belt (online)</li>
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>HyperMesh for FEA: Plastic and Sheet Metal Application (Skill-Lync)</li>
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>Basics for Sheet Metal Design for Mechanical Engineers (Udemy)</li>
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>Geometric Dimensioning &amp; Tolerancing: Basics (Udemy)</li>
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>Basics of Tolerance Stack-up Analysis and Fits in Engineering (Udemy)</li>
+              <li><svg aria-hidden="true"><use href="#i-badge"/></svg>SolidWorks course (Udemy)</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 9. CONTACT ===================== -->
+    <section class="dark" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-box">
+        <div class="reveal">
+          <p class="eyebrow" style="color:var(--cyan)">Contact</p>
+          <h2 id="contact-title" style="font-size:clamp(1.8rem,3.4vw,2.5rem)">Let us talk about your engineering challenge</h2>
+          <p style="color:#a9c2d0">I am open to mechanical design, structural analysis and product development roles, including international relocation. The quickest way to reach me is by email.</p>
+          <p style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+            <a class="btn btn-primary" href="mailto:kaminiramesharun@gmail.com?subject=Engineering%20opportunity"><svg aria-hidden="true"><use href="#i-mail"/></svg> Email me</a>
+            <a class="btn btn-ghost" href="assets/resume/Arunkarthick-Ramesh-Resume.pdf" download><svg aria-hidden="true"><use href="#i-download"/></svg> Download resume</a>
+          </p>
+        </div>
+        <ul class="contact-list reveal">
+          <li>
+            <svg aria-hidden="true"><use href="#i-mail"/></svg>
+            <div><small>Email</small><a href="mailto:kaminiramesharun@gmail.com" id="email-text">kaminiramesharun@gmail.com</a></div>
+            <button class="copy-btn" type="button" id="copy-email" aria-label="Copy email address">Copy</button>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-linkedin"/></svg>
+            <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/r-arun-karthick-445a8310a/" target="_blank" rel="noopener noreferrer">linkedin.com/in/r-arun-karthick-445a8310a</a></div>
+          </li>
+          <li>
+            <svg aria-hidden="true"><use href="#i-pin"/></svg>
+            <div><small>Location</small>India · open to international relocation</div>
+          </li>
+        </ul>
       </div>
     </section>
   </main>
-  <script>
-    (function () {
-      var like = document.getElementById("like");
-      var note = document.getElementById("like-note");
-      var liked = localStorage.getItem("ak-like") === "1";
-      function paintLike() {
-        like.setAttribute("aria-pressed", liked ? "true" : "false");
-        like.textContent = liked ? "Liked" : "Like";
-        note.textContent = liked ? "Thank you. This like stays on this browser." : "";
-      }
-      paintLike();
-      like.addEventListener("click", function () {
-        liked = !liked;
-        localStorage.setItem("ak-like", liked ? "1" : "0");
-        paintLike();
-      });
-
-      var form = document.getElementById("note-form");
-      var status = document.getElementById("note-status");
-      form.addEventListener("submit", function (event) {
-        event.preventDefault();
-        var message = document.getElementById("note-body").value.trim();
-        var name = document.getElementById("note-name").value.trim();
-        if (!message) return;
-        status.textContent = "Sending…";
-        fetch("https://formsubmit.co/ajax/kaminiramesharun@gmail.com", {
-          method: "POST",
-          headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify({
-            name: name || "Anonymous",
-            message: message,
-            _subject: "Portfolio feedback",
-            _template: "table",
-            _captcha: "false"
-          })
-        }).then(function (res) {
-          if (!res.ok) throw new Error("send failed");
-          form.reset();
-          status.textContent = "Sent. Thank you.";
-        }).catch(function () {
-          status.textContent = "The page could not send that. Email kaminiramesharun@gmail.com instead.";
-        });
-      });
-    })();
-  </script>
 
   <footer class="site-footer">
-    <p>Arunkarthick Ramesh · Karur, India</p>
-    <p><a href="mailto:kaminiramesharun@gmail.com">kaminiramesharun@gmail.com</a></p>
-    <p>Copyright © 2026 Arunkarthick Ramesh</p>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> Arunkarthick Ramesh. All rights reserved.</span>
+      <span>Mechanical Design &amp; Structural Analysis Engineer</span>
+    </div>
   </footer>
+
+  <button class="to-top" type="button" id="to-top" aria-label="Back to top"><svg aria-hidden="true"><use href="#i-up"/></svg></button>
+
+  <script src="js/main.js" defer></script>
 </body>
 </html>
